@@ -1,7 +1,51 @@
 {
     "@@locale": "en",
-    "counterAppBarTitle": "Counter",
-    "@counterAppBarTitle": {
-        "description": "Text shown in the AppBar of the Counter Page"
+    "favoritesGalleryErrorGenericMessage": "Something went wrong.",
+    "@favoritesGalleryErrorGenericMessage": {
+        "description": "Generic error message shown in the favorites gallery when something fails"
+    },
+    "favoritesGalleryErrorTryAgainLabel": "Try Again",
+    "@favoritesGalleryErrorTryAgainLabel": {
+        "description": "Label for the try again button in the favorites gallery error widget"
+    },
+    "favoritesGalleryAppBarTitle": "Favorite Coffees",
+    "@favoritesGalleryAppBarTitle": {
+        "description": "Title for the favorites gallery page app bar"
+    },
+    "favoritesGalleryEmptyMessage": "No favorite coffees yet.",
+    "@favoritesGalleryEmptyMessage": {
+        "description": "Message shown when the favorites gallery has no items"
+    },
+    "randomCoffeeImageAppBarTitle": "Very Good Coffee",
+    "@randomCoffeeImageAppBarTitle": {
+        "description": "Title for the random coffee image page app bar"
+    },
+    "randomCoffeeImageFavoritesGalleryTooltip": "Favorites gallery",
+    "@randomCoffeeImageFavoritesGalleryTooltip": {
+        "description": "Tooltip for the favorites gallery icon button in the random coffee image page"
+    },
+    "openGalleryButtonLabel": "View favorites",
+    "@openGalleryButtonLabel": {
+        "description": "Label for the button that opens the favorites gallery"
+    },
+    "randomCoffeeImageErrorMessage": "Failed to load new image",
+    "@randomCoffeeImageErrorMessage": {
+        "description": "Message shown when failing to load a new coffee image from network"
+    },
+    "randomCoffeeImageFetchNewImageTooltip": "Fetch new image",
+    "@randomCoffeeImageFetchNewImageTooltip": {
+        "description": "Tooltip shown when hovering the button that fetches a new coffee image"
+    },
+    "randomCoffeeImageRefreshLabel": "Refresh",
+    "@randomCoffeeImageRefreshLabel": {
+        "description": "Label for the refresh coffee image button"
+    },
+    "favoriteButtonFavoritedLabel": "Favorited",
+    "@favoriteButtonFavoritedLabel": {
+        "description": "Button label when the current image is already a favorite"
+    },
+    "favoriteButtonFavoriteLabel": "Favorite",
+    "@favoriteButtonFavoriteLabel": {
+        "description": "Button label when the current image is not a favorite yet"
     }
 }

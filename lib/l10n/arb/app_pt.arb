@@ -1,0 +1,52 @@
+{
+    "@@locale": "pt",
+    "favoritesGalleryErrorGenericMessage": "Algo deu errado.",
+    "@favoritesGalleryErrorGenericMessage": {
+        "description": "Mensagem de erro genérica exibida na galeria de favoritos quando algo falha"
+    },
+    "favoritesGalleryErrorTryAgainLabel": "Tentar novamente",
+    "@favoritesGalleryErrorTryAgainLabel": {
+        "description": "Rótulo do botão para tentar novamente na tela de erro da galeria de favoritos"
+    },
+    "favoritesGalleryAppBarTitle": "Cafés favoritos",
+    "@favoritesGalleryAppBarTitle": {
+        "description": "Título da barra superior da página da galeria de favoritos"
+    },
+    "favoritesGalleryEmptyMessage": "Ainda não há cafés favoritos.",
+    "@favoritesGalleryEmptyMessage": {
+        "description": "Mensagem exibida quando a galeria de favoritos não possui itens"
+    },
+    "randomCoffeeImageAppBarTitle": "Very Good Coffee",
+    "@randomCoffeeImageAppBarTitle": {
+        "description": "Título da barra superior da página de imagem aleatória de café"
+    },
+    "randomCoffeeImageFavoritesGalleryTooltip": "Galeria de favoritos",
+    "@randomCoffeeImageFavoritesGalleryTooltip": {
+        "description": "Tooltip do botão para abrir a galeria de favoritos na página de imagem aleatória"
+    },
+    "openGalleryButtonLabel": "Ver favoritos",
+    "@openGalleryButtonLabel": {
+        "description": "Rótulo do botão que abre a galeria de favoritos"
+    },
+    "randomCoffeeImageErrorMessage": "Falha ao carregar nova imagem",
+    "@randomCoffeeImageErrorMessage": {
+        "description": "Mensagem exibida ao ocorrer uma falha ao carregar uma nova imagem de café da rede"
+    },
+    "randomCoffeeImageFetchNewImageTooltip": "Buscar nova imagem",
+    "@randomCoffeeImageFetchNewImageTooltip": {
+        "description": "Tooltip exibida ao passar o cursor sobre o botão que busca uma nova imagem de café"
+    },
+    "randomCoffeeImageRefreshLabel": "Atualizar",
+    "@randomCoffeeImageRefreshLabel": {
+        "description": "Rótulo do botão que atualiza a imagem de café"
+    },
+    "favoriteButtonFavoritedLabel": "Favorito",
+    "@favoriteButtonFavoritedLabel": {
+        "description": "Rótulo do botão quando a imagem atual já está nos favoritos"
+    },
+    "favoriteButtonFavoriteLabel": "Favoritar",
+    "@favoriteButtonFavoriteLabel": {
+        "description": "Rótulo do botão quando a imagem atual ainda não está nos favoritos"
+    }
+}
+

@@ -16,16 +16,21 @@ dependencies:
   flutter_localizations:
     sdk: flutter
   intl: ^0.20.2
+  local_coffee_image_repository:
+    path: ./packages/repositories/local_coffee_image_repository
   remote_coffee_image_api:
     path: ./packages/data_sources/remote_coffee_image_api
   remote_coffee_image_repository:
     path: ./packages/repositories/remote_coffee_image_repository
+  sqflite_database:
+    path: ./packages/data_sources/sqflite_database
 
 dev_dependencies:
   bloc_test: ^10.0.0
   flutter_test:
     sdk: flutter
   mocktail: ^1.0.4
+  network_image_mock: ^2.1.1
   very_good_analysis: ^10.0.0
 
 flutter:
