@@ -1,9 +1,7 @@
 part of 'favorites_gallery_bloc.dart';
 
 sealed class FavoritesGalleryState extends Equatable {
-  const FavoritesGalleryState({
-    this.favorites = const []
-  });
+  const FavoritesGalleryState({this.favorites = const []});
 
   final List<FavoriteCoffeeModel> favorites;
 

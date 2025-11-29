@@ -71,8 +71,9 @@ class FavoriteButtonBloc
           ),
         );
       } else {
-        final savedFavorite =
-            await _localCoffeeImageRepository.saveFavorite(imageUrl);
+        final savedFavorite = await _localCoffeeImageRepository.saveFavorite(
+          imageUrl,
+        );
         emit(
           FavoriteButtonSuccess(
             imageUrl: imageUrl,

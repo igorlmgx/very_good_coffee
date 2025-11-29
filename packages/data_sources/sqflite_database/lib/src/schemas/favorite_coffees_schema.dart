@@ -14,7 +14,8 @@ class FavoriteCoffeesSchema {
   static const version = 1;
 
   /// SQL statement that creates the favorites table.
-  static const createTable = '''
+  static const createTable =
+      '''
     CREATE TABLE $tableName(
       id INTEGER PRIMARY KEY AUTOINCREMENT,
       image_path TEXT NOT NULL,

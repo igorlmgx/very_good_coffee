@@ -26,14 +26,15 @@ class FavoriteButton extends StatelessWidget {
                 ? null
                 : () {
                     context.read<FavoriteButtonBloc>().add(
-                          const FavoriteButtonToggled(),
-                        );
+                      const FavoriteButtonToggled(),
+                    );
                   },
             icon: Icon(icon),
             label: Text(label),
             style: ElevatedButton.styleFrom(
-              backgroundColor:
-                  isFavorite ? Theme.of(context).colorScheme.primary : null,
+              backgroundColor: isFavorite
+                  ? Theme.of(context).colorScheme.primary
+                  : null,
               foregroundColor: isFavorite ? Colors.white : null,
             ),
           ),

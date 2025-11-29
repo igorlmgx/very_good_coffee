@@ -10,8 +10,8 @@ class App extends StatelessWidget {
     required RemoteCoffeeImageRepository remoteCoffeeImageRepository,
     required LocalCoffeeImageRepository localCoffeeImageRepository,
     super.key,
-  })  : _remoteCoffeeImageRepository = remoteCoffeeImageRepository,
-        _localCoffeeImageRepository = localCoffeeImageRepository;
+  }) : _remoteCoffeeImageRepository = remoteCoffeeImageRepository,
+       _localCoffeeImageRepository = localCoffeeImageRepository;
 
   final RemoteCoffeeImageRepository _remoteCoffeeImageRepository;
   final LocalCoffeeImageRepository _localCoffeeImageRepository;

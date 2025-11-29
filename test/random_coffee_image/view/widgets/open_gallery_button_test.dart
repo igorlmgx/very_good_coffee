@@ -42,8 +42,7 @@ void main() {
       whenListen(
         favoriteButtonBloc,
         const Stream<FavoriteButtonState>.empty(),
-        initialState:
-            const FavoriteButtonSuccess(imageUrl: imageUrl),
+        initialState: const FavoriteButtonSuccess(imageUrl: imageUrl),
       );
     });
 
@@ -51,8 +50,9 @@ void main() {
       await favoriteButtonBloc.close();
     });
 
-    testWidgets('opens gallery and re-checks favorite status on return',
-        (tester) async {
+    testWidgets('opens gallery and re-checks favorite status on return', (
+      tester,
+    ) async {
       await tester.pumpWidget(
         RepositoryProvider<LocalCoffeeImageRepository>.value(
           value: repository,

@@ -73,7 +73,8 @@ void main() {
       expect(find.byIcon(Icons.error_outline), findsOneWidget);
     });
 
-    testWidgets('renders image and notifies callback on success', (tester) async {
+    testWidgets('renders image and notifies callback '
+        'on success', (tester) async {
       const imageUrl = 'https://coffee.example/image.jpg';
       setBlocState(const RandomCoffeeImageSuccess(coffeeImageUrl: imageUrl));
       var callbackUrl = '';
@@ -100,4 +101,3 @@ void main() {
     });
   });
 }
-

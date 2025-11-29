@@ -46,9 +46,9 @@ class FavoritesGalleryView extends StatelessWidget {
           if (state is FavoritesGalleryFailure) {
             return GalleryError(
               message: state.errorMessage,
-              onTryAgain: () => context
-                  .read<FavoritesGalleryBloc>()
-                  .add(const FavoritesGalleryRequested()),
+              onTryAgain: () => context.read<FavoritesGalleryBloc>().add(
+                const FavoritesGalleryRequested(),
+              ),
             );
           }
 
@@ -56,7 +56,7 @@ class FavoritesGalleryView extends StatelessWidget {
             if (state.favorites.isEmpty) {
               return const GalleryEmpty();
             }
-            
+
             return GalleryGrid(favorites: state.favorites);
           }
 

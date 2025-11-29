@@ -10,8 +10,8 @@ class RandomCoffeeImageBloc
     extends Bloc<RandomCoffeeImageEvent, RandomCoffeeImageState> {
   RandomCoffeeImageBloc({
     required RemoteCoffeeImageRepository remoteCoffeeImageRepository,
-  })  : _remoteCoffeeImageRepository = remoteCoffeeImageRepository,
-        super(const RandomCoffeeImageInitial()) {
+  }) : _remoteCoffeeImageRepository = remoteCoffeeImageRepository,
+       super(const RandomCoffeeImageInitial()) {
     on<NewCoffeeImageRequested>(_onCoffeeImageFetched);
   }
 
@@ -23,8 +23,8 @@ class RandomCoffeeImageBloc
   ) async {
     emit(const RandomCoffeeImageLoading());
     try {
-      final coffeeImageUrl =
-          await _remoteCoffeeImageRepository.fetchRandomCoffeeImageUrl();
+      final coffeeImageUrl = await _remoteCoffeeImageRepository
+          .fetchRandomCoffeeImageUrl();
       emit(RandomCoffeeImageSuccess(coffeeImageUrl: coffeeImageUrl));
     } on Object catch (error) {
       emit(RandomCoffeeImageFailure(errorMessage: error.toString()));

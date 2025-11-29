@@ -11,7 +11,8 @@ class _MockHttpClient extends Mock implements http.Client {}
 
 void main() {
   setUpAll(() {
-    registerFallbackValue(Uri.parse('https://coffee.alexflipnote.dev/random.json'));
+    registerFallbackValue(
+        Uri.parse('https://coffee.alexflipnote.dev/random.json'));
   });
 
   group('CoffeeImageApiClient', () {

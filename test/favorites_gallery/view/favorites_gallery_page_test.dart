@@ -12,6 +12,7 @@ import 'package:very_good_coffee/favorites_gallery/view/widgets/favorite_card.da
 import 'package:very_good_coffee/favorites_gallery/view/widgets/gallery_empty.dart';
 import 'package:very_good_coffee/favorites_gallery/view/widgets/gallery_error.dart';
 import 'package:very_good_coffee/favorites_gallery/view/widgets/gallery_grid.dart';
+import 'package:very_good_coffee/l10n/l10n.dart';
 
 import '../../helpers/helpers.dart';
 
@@ -19,7 +20,8 @@ class _MockFavoritesGalleryBloc
     extends MockBloc<FavoritesGalleryEvent, FavoritesGalleryState>
     implements FavoritesGalleryBloc {}
 
-class _FakeFavoritesGalleryEvent extends Fake implements FavoritesGalleryEvent {}
+class _FakeFavoritesGalleryEvent extends Fake
+    implements FavoritesGalleryEvent {}
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
@@ -56,7 +58,7 @@ void main() {
       tempDir = await Directory.systemTemp.createTemp('gallery_view_test');
       final file = File('${tempDir.path}/coffee.jpg');
       await file.writeAsBytes(List.generate(10, (index) => index));
-      
+
       favorite = FavoriteCoffeeModel(
         id: 1,
         imagePath: file.path,
@@ -85,8 +87,12 @@ void main() {
 
       await pumpView(tester);
 
+      final context = tester.element(find.byType(FavoritesGalleryView));
+
       expect(find.byType(GalleryError), findsOneWidget);
-      await tester.tap(find.text('Try Again'));
+      await tester.tap(
+        find.text(context.l10n.favoritesGalleryErrorTryAgainLabel),
+      );
       await tester.pump();
 
       verify(
@@ -94,7 +100,9 @@ void main() {
       ).called(1);
     });
 
-    testWidgets('shows GalleryEmpty when there are no favorites', (tester) async {
+    testWidgets('shows GalleryEmpty when there are no favorites', (
+      tester,
+    ) async {
       setBlocState(const FavoritesGallerySuccess(favorites: []));
 
       await pumpView(tester);
@@ -114,4 +122,3 @@ void main() {
     });
   });
 }
-

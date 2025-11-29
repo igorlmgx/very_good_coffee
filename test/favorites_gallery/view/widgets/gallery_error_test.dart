@@ -1,17 +1,11 @@
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mocktail/mocktail.dart';
 import 'package:very_good_coffee/favorites_gallery/view/widgets/gallery_error.dart';
 import 'package:very_good_coffee/l10n/l10n.dart';
 
 import '../../../helpers/helpers.dart';
 
-class _MockBuildContext extends Mock implements BuildContext {}
-
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
-
-  final context = _MockBuildContext();
 
   group('GalleryError', () {
     testWidgets('renders provided message and callback', (tester) async {
@@ -28,6 +22,7 @@ void main() {
 
       expect(find.text('error'), findsOneWidget);
 
+      final context = tester.element(find.byType(GalleryError));
       final tryAgainText = context.l10n.favoritesGalleryErrorTryAgainLabel;
 
       await tester.tap(find.text(tryAgainText));

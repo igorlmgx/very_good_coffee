@@ -114,9 +114,9 @@ class LocalCoffeeImageRepository {
     }
 
     final timestamp = DateTime.now().millisecondsSinceEpoch;
-    
+
     final fileName = imageUrl.split('/').last;
-    
+
     final filePath = path.join(
       favoritesDirectory.path,
       '${timestamp}_$fileName',

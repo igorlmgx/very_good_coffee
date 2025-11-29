@@ -38,11 +38,13 @@ void main() {
       database = _MockSqfliteDatabase();
       httpClient = _MockHttpClient();
 
-      documentsDirectory =
-          await Directory.systemTemp.createTemp('local_repo_test');
+      documentsDirectory = await Directory.systemTemp.createTemp(
+        'local_repo_test',
+      );
 
-      PathProviderPlatform.instance =
-          _FakePathProviderPlatform(documentsDirectory);
+      PathProviderPlatform.instance = _FakePathProviderPlatform(
+        documentsDirectory,
+      );
 
       repository = LocalCoffeeImageRepository(
         database: database,
@@ -111,7 +113,8 @@ void main() {
       expect(File(expectedPath).existsSync(), isTrue);
     });
 
-    test('saveFavorite throws FavoriteSaveFailure on download failure', () async {
+    test('saveFavorite throws FavoriteSaveFailure '
+        'on download failure', () async {
       const imageUrl = 'https://coffee.example/error.jpg';
       when(
         () => database.query(
@@ -170,7 +173,8 @@ void main() {
       ).called(1);
     });
 
-    test('deleteFavorite throws FavoriteDeleteFailure when database fails', () async {
+    test('deleteFavorite throws FavoriteDeleteFailure '
+        'when database fails', () async {
       const favorite = FavoriteCoffeeModel(
         id: 1,
         imagePath: '/tmp/missing.jpg',
@@ -198,4 +202,3 @@ void main() {
     });
   });
 }
-
