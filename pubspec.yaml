@@ -31,7 +31,7 @@ dev_dependencies:
     sdk: flutter
   mocktail: ^1.0.4
   network_image_mock: ^2.1.1
-  very_good_analysis: ^10.0.0
+  very_good_analysis: ^10.2.0
 
 flutter:
   generate: true
